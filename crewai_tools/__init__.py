@@ -52,6 +52,7 @@ from .tools import (
     MultiOnTool,
     MySQLSearchTool,
     NL2SQLTool,
+    NumGuardTool,
     OCRTool,
     OxylabsAmazonProductScraperTool,
     OxylabsAmazonSearchScraperTool,
